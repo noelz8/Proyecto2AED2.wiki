@@ -1,0 +1,2 @@
+El proyecto se trata de implementar un juego de damas en C++ usando los principios de backtracking como una simulacion de tipo de IA, donde el usuario tratara de derrotar al CPU y la CPU derrotar al usuario. 
+Los movimientos del usuario se realizaran atravez de un control remoto controlado por Arduino. El programa contara con una interfaz grafica, donde se mostrara un tablerto de damas con las fichas.
